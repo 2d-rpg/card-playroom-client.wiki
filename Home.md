@@ -3,7 +3,7 @@ Welcome to the card-game-simulator wiki!
 
 # How to debug
 
-1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), Android(https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
+1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), [Android](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
 2. Expoアカウントを作成し，ログインする
 3. [Docker](https://www.docker.com/get-started)をPCにインストールする
 4. VS Codeに拡張機能[Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)をインストールする(おそらく前回のDixit開発時に入れているはず)

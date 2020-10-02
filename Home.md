@@ -10,6 +10,6 @@ Welcome to the card-game-simulator wiki!
 5. VS Codeの画面左下にある緑のボタンを押して，`Remote-Containers: Reopen in Container`を選択するとdockerのセットアップが始まるので，終わるまで待つ
 6. VS Code上でターミナルを開き，`yarn install --frozen-lockfile`を実行してnode modulesをインストールする
 7. `expo start`を実行して，`Expo DevTools is running at http://localhost:19002/`となってると思うので，`cmd + クリック`でブラウザから開く
-8. 左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択するとビルドが始まるので，終わるまで待つ
+8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択するとビルドが始まるので，終わるまで待つ
 9. ビルドが終わったら，iPhoneのカメラからQRコードを読み取って，Expoアプリで開くとアプリのデバッグが可能となる
 10. その後，VS Code上でApp.tsxのTSX内をいじれば(例えば\<TEXT\>タグを複製するなど)，iPhone上の画面も変わり，リアルタイムでプレビューが可能となる

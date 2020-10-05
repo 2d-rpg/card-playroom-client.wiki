@@ -12,7 +12,7 @@ Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
 
 1. 今回は機能ごとにブランチを作るので，各機能がキリの良いところで完成したら順次プルリクエストを投げてください
 2. 最新のコミットを忘れずに行い，pushする
-3. `create new pull request` から作成し，題名は `${主に何をやったか} (develop ← feature/${機能名})`にする
+3. `New pull request` から作成し，題名は `${主に何をやったか} (develop ← feature/${機能名})`にする
 4. プロジェクト内の他の3人をreviewerに入れる
 5. descriptionに，何をやったかを箇条書きで書く(コミットと対応付けるとなお良い)
 6. reviewerに指摘された部分を修正後，基本的に全員が動作確認を行い，approveされたらマージを行う

@@ -2,11 +2,11 @@
 
 ## Release Note
 
-Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Release-Note)!
+Jump to [here](./Release-Note)!
 
 ## Meeting Log
 
-Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
+Jump to [here](./Meeting-Log)!
 
 ## How to create Pull Request
 

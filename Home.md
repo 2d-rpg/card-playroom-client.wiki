@@ -8,15 +8,25 @@ Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Release-Note)!
 
 Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
 
+## How to create Pull Request
+
+1. 今回は機能ごとにブランチを作るので，各機能がキリの良いところで完成したら順次プルリクエストを投げてください
+2. 最終コミットを忘れずに行い，pushする
+3. `create new pull request` から作成し，題名は `${主に何をやったか} (develop ← feature/${機能名})`にする
+4. プロジェクト内の他の3人をreviewerに入れる
+5. descriptionに，何をやったかを箇条書きで書くこと(コミットと対応付けるとなお良い)
+6. reviewerに指摘された部分を修正後，基本的に全員が動作確認を行い，approveされたらマージを行う
+7. マージ後，developブランチのコミットにリリースのタグ付けを行う
+
 ## How to debug
 
 1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), [Android](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
 2. Expoアカウントを作成し，ログインする
 3. [Docker](https://www.docker.com/get-started)をPCにインストールする
 4. VS Codeに拡張機能[Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)をインストールする(おそらく前回のDixit開発時に入れているはず)
-5. VS CodeでcardGameSimulatorを開いた状態で，画面左下にある緑のボタンを押して，`Remote-Containers: Reopen in Container`を選択するとdockerのセットアップが始まるので，終わるまで待つ
+5. VS CodeでcardGameSimulatorを開いた状態で，画面左下にある緑のボタンを押して，`Remote-Containers: Reopen in Container`を選択するとdockerのセットアップが始まるので，終わるまで待つ(2回目以降は，ターミナルから`code ${card-game-simulatorリポジトリのフォルダ}`でVS Codeを開くと，右下に`Reopen in Container`とリコメンドが出るのでそれを選択する)
 6. VS Code上でターミナルを開き，`yarn install --frozen-lockfile`を実行してnode modulesをインストールする
 7. `expo start`を実行して，`Expo DevTools is running at http://localhost:19002/`となってると思うので，`cmd + クリック`でブラウザから開く
-8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択するとビルドが始まるので，終わるまで待つ
-9. ビルドが終わったら，iPhoneのカメラからQRコードを読み取って，Expoアプリで開くとアプリのデバッグが可能となる
-10. その後，VS Code上でApp.tsxのTSX内をいじれば(例えば\<TEXT\>タグを複製するなど)，iPhone上の画面も変わり，リアルタイムでプレビューが可能となる
+8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択する
+9. iPhoneのカメラからQRコードを読み取って，Expoアプリで開くとビルドが始まりアプリのデバッグが可能となる(2回目以降はQRを読まずとも．Projectsタブの`RECENTLY OPENED`またはProfileタグの`PUBLISHED PROJECTS`からできる)
+10. その後，VS Code上でApp.tsxのTSX内をいじれば(例えば\<TEXT\>タグを複製するなど)，Expoアプリ上の画面も変わり，リアルタイムでプレビューが可能となる

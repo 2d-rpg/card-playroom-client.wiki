@@ -1,0 +1,11 @@
+## v0.0.1 (09/10/2020)
+
+- 各初期設定 (#1 develop ← feature/initialize)
+
+    - vscodeのremote containerの初期設定
+    - lint, formatterの初期設定
+    - expoの初期設定
+
+## v0.0.0 (02/10/2020)
+
+- initial commit

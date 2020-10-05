@@ -1,7 +1,14 @@
-Welcome to the card-game-simulator wiki!
+# card-game-simulator wiki
 
+## Release Note
 
-# How to debug
+Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Release-Note)!
+
+## Meeting Log
+
+Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
+
+## How to debug
 
 1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), [Android](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
 2. Expoアカウントを作成し，ログインする

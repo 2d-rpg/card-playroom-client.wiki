@@ -21,7 +21,7 @@ Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
     2. `git push origin --tags`でリモートに共有する
     - `git tag -d <tag-name>`でタグの削除ができる
     - 例: `git tag -a v0.0.0 703ab71 -m "Initial release"`
-8. [Release Note](../Release-Note)に追記する(書き方は既に書かれている過去のものを参考にすると良い)
+8. [Release Note](./Release-Note)に追記する(書き方は既に書かれている過去のものを参考にすると良い)
 
 ## How to debug
 

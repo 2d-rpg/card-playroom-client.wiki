@@ -2,9 +2,9 @@
 
 - attendees: bana118, nonofefe, YasuakiYoshii and wabetarou
 - Done: 
-    - 
+    - ???
 - TODO:
-    - 
+    - ???
 
 ## 02/10/2020
 

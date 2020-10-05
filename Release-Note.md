@@ -8,4 +8,4 @@
 
 ## v0.0.0 (02/10/2020)
 
-- initial commit (703ab71)
+- [initial commit](../commit/703ab711ad50b66a2086ae7419f2ab9f83a511f0)

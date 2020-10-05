@@ -1,6 +1,6 @@
 ## v0.0.1 (09/10/2020)
 
-- 各初期設定 (PR #1 develop ← feature/initialize)
+- 各初期設定 ([PR #1](../pull/1) develop ← feature/initialize)
 
     - vscodeのremote containerの初期設定
     - lint, formatterの初期設定

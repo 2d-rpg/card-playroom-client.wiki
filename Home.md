@@ -11,12 +11,17 @@ Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
 ## How to create Pull Request
 
 1. 今回は機能ごとにブランチを作るので，各機能がキリの良いところで完成したら順次プルリクエストを投げてください
-2. 最終コミットを忘れずに行い，pushする
+2. 最新のコミットを忘れずに行い，pushする
 3. `create new pull request` から作成し，題名は `${主に何をやったか} (develop ← feature/${機能名})`にする
 4. プロジェクト内の他の3人をreviewerに入れる
-5. descriptionに，何をやったかを箇条書きで書くこと(コミットと対応付けるとなお良い)
+5. descriptionに，何をやったかを箇条書きで書く(コミットと対応付けるとなお良い)
 6. reviewerに指摘された部分を修正後，基本的に全員が動作確認を行い，approveされたらマージを行う
 7. マージ後，developブランチのコミットにリリースのタグ付けを行う
+    1. `git tag -a <tag-name> <commit-hash> -m "message"`でタグ付を行い
+    2. `git push origin --tags`でリモートに共有する
+    - `git tag -d <tag-name>`でタグの削除ができる
+    - 例: `git tag -a v0.0.0 703ab71 -m "Initial release"`
+8. Release Noteに追記する(書き方は既に書かれている過去のものを参考にすると良い)
 
 ## How to debug
 
@@ -26,7 +31,7 @@ Jump to [here](https://github.com/2d-rpg/card-game-simulator/wiki/Meeting-Log)!
 4. VS Codeに拡張機能[Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)をインストールする(おそらく前回のDixit開発時に入れているはず)
 5. VS CodeでcardGameSimulatorを開いた状態で，画面左下にある緑のボタンを押して，`Remote-Containers: Reopen in Container`を選択するとdockerのセットアップが始まるので，終わるまで待つ(2回目以降は，ターミナルから`code ${card-game-simulatorリポジトリのフォルダ}`でVS Codeを開くと，右下に`Reopen in Container`とリコメンドが出るのでそれを選択する)
 6. VS Code上でターミナルを開き，`yarn install --frozen-lockfile`を実行してnode modulesをインストールする
-7. `expo start`を実行して，`Expo DevTools is running at http://localhost:19002/`となってると思うので，`cmd + クリック`でブラウザから開く
+7. (2回目以降はここから)`expo start`を実行して，`Expo DevTools is running at http://localhost:19002/`となってると思うので，`cmd + クリック`でブラウザから開く
 8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択する
 9. iPhoneのカメラからQRコードを読み取って，Expoアプリで開くとビルドが始まりアプリのデバッグが可能となる(2回目以降はQRを読まずとも．Projectsタブの`RECENTLY OPENED`またはProfileタグの`PUBLISHED PROJECTS`からできる)
 10. その後，VS Code上でApp.tsxのTSX内をいじれば(例えば\<TEXT\>タグを複製するなど)，Expoアプリ上の画面も変わり，リアルタイムでプレビューが可能となる

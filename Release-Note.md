@@ -6,6 +6,6 @@
     - lint, formatterの初期設定
     - expoの初期設定
 
-## v0.0.0 (02/10/2020)
+## [v0.0.0](703ab711ad50b66a2086ae7419f2ab9f83a511f0) (02/10/2020)
 
 - initial commit

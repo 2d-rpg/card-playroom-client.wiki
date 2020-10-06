@@ -1,3 +1,6 @@
+[![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
+[![Discord](https://img.shields.io/discord/761085962724966423?logo=discord)](https://discordapp.com/api/guilds/761085962724966423/widget.json)
+
 ## 09/10/2020
 
 - Attendees: bana118, nonofefe, YasuakiYoshii and wabetarou

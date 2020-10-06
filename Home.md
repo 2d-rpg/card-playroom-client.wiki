@@ -4,7 +4,7 @@
 [![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
 [![Discord](https://img.shields.io/discord/761085962724966423?logo=discord)](https://discordapp.com/api/guilds/761085962724966423/widget.json)
 
-## Release Note
+## ![start](https://www.flaticon.com/free-icon/shuttle_2285551?term=start&page=3&position=12) Release Note
 
 Jump to [here](./Release-Note)!
 

@@ -7,6 +7,8 @@
 
 ## [v0.0.2](../v0.0.2) (TBD)
 
+- [??? (develop ← feature/???) #??](../pull/??)
+
 ## [v0.0.1](../v0.0.1) (09/10/2020)
 
 - [各種初期設定 (develop ← feature/initialize) #1](../pull/1)

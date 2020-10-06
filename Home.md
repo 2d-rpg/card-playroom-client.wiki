@@ -1,6 +1,8 @@
 # Card Game Simulator Wiki
 
+[![Release](https://img.shields.io/github/v/release/2d-rpg/card-game-simulator?include_prereleases)](https://github.com/2d-rpg/card-game-simulator/releases)
 [![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
+[![Discord](https://img.shields.io/discord/761085962724966423?logo=discord)](https://discordapp.com/api/guilds/761085962724966423/widget.json)
 
 ## Release Note
 

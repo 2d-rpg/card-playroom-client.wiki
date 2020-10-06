@@ -1,6 +1,6 @@
 # card-game-simulator wiki
 
-[![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)]
+[![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
 
 ## Release Note
 

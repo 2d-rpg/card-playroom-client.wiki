@@ -1,3 +1,6 @@
+[![Release](https://img.shields.io/github/v/release/2d-rpg/card-game-simulator?include_prereleases)](https://github.com/2d-rpg/card-game-simulator/releases)
+[![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
+
 ## [v0.0.1](../tree/v0.0.1) (09/10/2020)
 
 - 各初期設定 ([PR #1](../pull/1) develop ← feature/initialize)

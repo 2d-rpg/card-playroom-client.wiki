@@ -12,9 +12,9 @@
     - expoの初期設定
 
     - [CodeQLの追加 (feature/initialize ← feature/add codeql) #2](../pull/2)
-        - codeql-analysis.ymlの追加
-        - README.mdのバッジの追加
-        - TypeScript Error Reporterの追加
+        - [codeql-analysis.yml](https://github.com/2d-rpg/card-game-simulator/pull/2/files#diff-4a2062e4c1189e390d76677db2b0f372)の追加
+        - [README.md](https://github.com/2d-rpg/card-game-simulator/pull/2/files#diff-04c6e90faac2675aa89e2176d2eec7d8)にバッジの追加
+        - [expo.yml](https://github.com/2d-rpg/card-game-simulator/pull/2/files#diff-0b5735ff9bc33510d8638be368af23fe)に[TypeScript Error Reporter](https://github.com/marketplace/actions/typescript-error-reporter)の追加
 
 ## [v0.0.0](../v0.0.0) (02/10/2020)
 

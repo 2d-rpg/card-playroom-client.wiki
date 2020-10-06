@@ -3,11 +3,16 @@
 
 ## [v0.0.1](../tree/v0.0.1) (09/10/2020)
 
-- 各初期設定 ([PR #1](../pull/1) develop ← feature/initialize)
+- [各種初期設定 (develop ← feature/initialize) #1](../pull/1)
 
     - vscodeのremote containerの初期設定
     - lint, formatterの初期設定
     - expoの初期設定
+
+    - [CodeQLの追加 (feature/initialize ← feature/add codeql) #2](../pull/2)
+        - codeql-analysis.ymlの追加
+        - README.mdのバッジの追加
+        - TypeScript Error Reporterの追加
 
 ## [v0.0.0](../tree/v0.0.0) (02/10/2020)
 

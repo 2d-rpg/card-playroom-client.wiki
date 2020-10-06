@@ -3,11 +3,11 @@
 
 # [v0.1.0](../v0.1.0) (TBD)
 
-- [??? (main ← develop) #??](../pull/??)
+- [<title> (main ← develop) #<number>](../pull/<number>)
 
 ## [v0.0.2](../v0.0.2) (TBD)
 
-- [??? (develop ← feature/???) #??](../pull/??)
+- [<title> (develop ← feature/<feature name>) #<number>](../pull/<number>)
 
 ## [v0.0.1](../v0.0.1) (09/10/2020)
 

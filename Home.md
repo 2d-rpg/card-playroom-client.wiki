@@ -1,5 +1,7 @@
 # card-game-simulator wiki
 
+[![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)]
+
 ## Release Note
 
 Jump to [here](./Release-Note)!

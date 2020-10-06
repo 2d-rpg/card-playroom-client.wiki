@@ -9,6 +9,8 @@
 
 - [\<title\> (develop ← feature/\<feature name\>) #\<number\>](../pull/\<number\>)
 
+    - \<detail\>
+
 ## [v0.0.1](../v0.0.1) (09/10/2020)
 
 - [各種初期設定 (develop ← feature/initialize) #1](../pull/1)

@@ -18,6 +18,8 @@ Jump to [here](./Release-Note)!
     - <detail>
 ```
 
+リリースノートに関しては，wikiではなく，[Releases](https://github.com/2d-rpg/card-game-simulator/releases)の方に全部書いてしまってもいいかなと思ってます
+
 ## <img src="https://user-images.githubusercontent.com/42469701/95277877-d6125700-0889-11eb-8835-e3875f7275d8.png" width="20px"> Meeting Log
 
 Jump to [here](./Meeting-Log)!

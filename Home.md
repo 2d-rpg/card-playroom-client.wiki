@@ -36,6 +36,6 @@ Jump to [here](./Meeting-Log)!
 5. VS Codeでcard-game-simulatorを開いた状態で，画面左下にある緑のボタンを押して，`Remote-Containers: Reopen in Container`を選択するとdockerのセットアップが始まるので，終わるまで待つ(2回目以降は，ターミナルから`code ${card-game-simulatorリポジトリのフォルダ}`でVS Codeを開くと，右下に`Reopen in Container`とリコメンドが出るのでそれを選択する)
 6. VS Code上でターミナルを開き，`yarn install --frozen-lockfile`を実行してnode modulesをインストールする
 7. (2回目以降はここから)`expo start`を実行して，`Expo DevTools is running at http://localhost:19002/`となってると思うので，`cmd + クリック`でブラウザから開く
-8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択する
+8. 開いたブラウザ上のページで左のサイドバー(白い部分)にある`CONNECTION`がデフォルトでは`LAN`になっていると思うので，そこを`TUNNEL`を選択する(手順7で`expo start --tunnel`にすると直接`TUNNEL`にできる)
 9. iPhoneのカメラからQRコードを読み取って，Expoアプリで開くとビルドが始まりアプリのデバッグが可能となる(2回目以降はQRを読まずとも．Projectsタブの`RECENTLY OPENED`またはProfileタグの`PUBLISHED PROJECTS`からできる)
 10. その後，VS Code上でApp.tsxのTSX内をいじれば(例えば\<TEXT\>タグを複製するなど)，Expoアプリ上の画面も変わり，リアルタイムでプレビューが可能となる

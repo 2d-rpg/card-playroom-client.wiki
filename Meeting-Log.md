@@ -7,10 +7,6 @@
 - Attendees: bana118, nonofefe, YasuakiYoshii and wabetarou
 - Done: 
     - CodeQLの追加 ([#2](../pull/2))
-    - [Pull Requestの作成手順](../../wiki#-how-to-create-pull-request)共有
-    - _日程調整_
-    - _機能（必須機能とオプション機能）_
-    - _コンポーネントに基づいたクラス図の設計)_
 - Todo:
     - ???
 
@@ -23,6 +19,7 @@
     - [GitHubのリポジトリ](https://github.com/2d-rpg/card-game-simulator)を作成
     - feature/initializeブランチにてDockerの環境構築とExpoの初期設定完了　→ Android, iOS両方で動作確認 ([#1](../pull/1))
 - Todo:
+    - [Pull Requestの作成手順](../../wiki#-how-to-create-pull-request)共有
     - 日程調整
     - 機能（必須機能とオプション機能）
     - コンポーネントに基づいたクラス図の設計

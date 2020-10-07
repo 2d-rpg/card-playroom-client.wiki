@@ -27,7 +27,7 @@ Jump to [here](./Meeting-Log)!
     - 例: `git tag -a v0.0.0 703ab71 -m "Initial release"`
 8. [Release Note](./Release-Note)に追記する(書き方は既に書かれている過去のものを参考にすると良い)
 
-## <img src="https://user-images.githubusercontent.com/42469701/95278626-9482ab80-088b-11eb-8992-55c4700e2a67.png" width="20px"> How to debug
+## <img src="https://user-images.githubusercontent.com/42469701/95278772-ea575380-088b-11eb-96e7-61443c2b10d1.png" width="20px"> How to debug
 
 1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), [Android](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
 2. Expoアカウントを作成し，ログインする

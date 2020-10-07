@@ -4,15 +4,15 @@
 [![PullRequest](https://img.shields.io/github/issues-pr/2d-rpg/card-game-simulator?logo=github)](https://github.com/2d-rpg/card-game-simulator/pulls)
 [![Discord](https://img.shields.io/discord/761085962724966423?logo=discord)](https://discordapp.com/api/guilds/761085962724966423/widget.json)
 
-## Release Note
+## <img src="https://user-images.githubusercontent.com/42469701/95277873-d27ed000-0889-11eb-8539-3ae48a466ed1.png" width="20px"> Release Note
 
 Jump to [here](./Release-Note)!
 
-## Meeting Log
+## <img src="https://user-images.githubusercontent.com/42469701/95277877-d6125700-0889-11eb-8835-e3875f7275d8.png" width="20px"> Meeting Log
 
 Jump to [here](./Meeting-Log)!
 
-## How to create Pull Request
+## <img src="https://user-images.githubusercontent.com/42469701/95277884-dca0ce80-0889-11eb-883e-b1bbcaf33030.png" width="15px"> How to create Pull Request
 
 1. 今回は機能ごとにブランチを作るので，各機能がキリの良いところで完成したら順次プルリクエストを投げてください
 2. 最新のコミットを忘れずに行い，pushする
@@ -27,7 +27,7 @@ Jump to [here](./Meeting-Log)!
     - 例: `git tag -a v0.0.0 703ab71 -m "Initial release"`
 8. [Release Note](./Release-Note)に追記する(書き方は既に書かれている過去のものを参考にすると良い)
 
-## How to debug
+## <img src="https://user-images.githubusercontent.com/42469701/95278375-04dcfd00-088b-11eb-8a80-a1401e5a186b.png" width="25px"> How to debug
 
 1. スマホorタブレットにExpoアプリ([iOS](https://apps.apple.com/jp/app/expo-client/id982107779), [Android](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=ja))をインストールする
 2. Expoアカウントを作成し，ログインする

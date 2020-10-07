@@ -8,9 +8,31 @@
 
 Jump to [here](./Release-Note)!
 
+### Release Note Template
+
+```markdown
+## [v0.<minor>.<build>](../v0.<minor>.<build>) (TBD)
+
+- [<title> (develop ← feature/<feature name>) #<number>](../pull/<number>)
+
+    - <detail>
+```
+
 ## <img src="https://user-images.githubusercontent.com/42469701/95277877-d6125700-0889-11eb-8835-e3875f7275d8.png" width="20px"> Meeting Log
 
 Jump to [here](./Meeting-Log)!
+
+### Meeting Log Template
+
+```markdown
+## DD/MM/2020
+
+- Attendees: bana118, nonofefe, YasuakiYoshii and wabetarou
+- Done: 
+    - ???
+- Todo:
+    - ???
+```
 
 ## <img src="https://user-images.githubusercontent.com/42469701/95277884-dca0ce80-0889-11eb-883e-b1bbcaf33030.png" width="15px"> How to create Pull Request
 
